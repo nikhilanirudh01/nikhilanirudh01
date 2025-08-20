@@ -1,5 +1,5 @@
 ## 💫 About Me:
-### Hi there, I’m Nikhil 👋  <br><br>🎓 Master’s graduate with Information Technology from **Arizona State University**<br>💡 Passionate about Data Science, AI/ML and Cloud Engineering  <br>🔭 Experienced in research, real-world problem solving and projects  <br>🌱 Currently exploring advanced AI tools, scalable ML pipelines and integration with Cloud. <br>📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/nikani893/) | nikhil.anirudh21@gmail.com  <br>⚡ Fun fact: I love asking questions and learning- guess that's why I love dwelling into data!<br>
+### Hi there, I’m Nikhil 👋  <br><br>🎓 Master’s graduate with Information Technology from **Arizona State University**<br>💡 Passionate about Data Science, AI/ML and Cloud Engineering  <br>🔭 Experienced in research, real-world problem solving and projects  <br>🌱 Currently exploring advanced AI tools, scalable ML pipelines and integration with Cloud. <br>📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/nikani893/) | nikhil.anirudh21@gmail.com  <br>⚡ Fun fact: I love asking questions and learning- that's what makes me love dwelling into data!<br>
 
 
 ### 🌐 Socials:
